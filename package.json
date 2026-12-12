@@ -1,0 +1,25 @@
+{
+  "name": "cybershield-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CyberShield AI - simulated enterprise cybersecurity command center (demo data only)",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "dev": "node build.mjs --watch"
+  },
+  "dependencies": {
+    "d3-shape": "*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-icons": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/d3-shape": "*",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "esbuild": "*",
+    "typescript": "*"
+  }
+}
